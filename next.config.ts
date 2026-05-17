@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // A clean, minimal config without deprecated SWC options
 };
 
 export default nextConfig;
